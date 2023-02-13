@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.0.4](https://gitea.deepak.science:2222/physics/dreader/compare/0.0.3...0.0.4) (2023-02-13)
+
+
+### Features
+
+* adds summary statistics calculator ([0139a88](https://gitea.deepak.science:2222/physics/dreader/commit/0139a8890957b916b2fd72cf56cfac1c41d0aaeb))
+
 ### [0.0.3](https://gitea.deepak.science:2222/physics/dreader/compare/0.0.2...0.0.3) (2023-02-13)
 
 
