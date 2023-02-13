@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "dreader"
-version = "0.0.1"
+version = "0.0.2"
 description = "Deepdog Reader"
 authors = ["Deepak <dmallubhotla+github@gmail.com>"]
 license = "GPL-3.0-only"
