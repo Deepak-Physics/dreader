@@ -1,0 +1,2 @@
+config_seed,sample_index,htcondor_subseed_count,temperature,orientation,pfixexp,avg_filled,total_slots,strain_field_type,strain_field,count,success,likelihood,cumulative_prob_from_zero_temp
+1,2,7,3,fixedz,3.2,10,15,nonzeromean,0.031,10000000,0,1e-08,1.033563403972855812836927194E-7
