@@ -24,7 +24,6 @@ def test_one_line_summary_read():
 	)
 
 	with open(TEST_DATA_DIR / "example_one_line_summary.csv") as json_file:
-
 		parsed_rows = read_all_rows(json_file)
 		assert len(parsed_rows) == 1, "should have had exactly one row in file"
 

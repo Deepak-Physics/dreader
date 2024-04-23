@@ -17,7 +17,6 @@ def test_read_data():
 		4.908211361407665,
 	)
 	with open(TEST_DATA_DIR / "example-config-params.json") as json_file:
-
 		parsed_dict = json.load(json_file)
 		actual = dreader.config_params.dict_to_params(parsed_dict)
 

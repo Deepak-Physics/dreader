@@ -3,6 +3,8 @@ from dreader.config_params.params import (
 	StrainFieldType,
 	ConfigParams,
 	dict_to_params,
+	SimpleConfigParams,
+	dict_to_simple_params,
 )
 
 __all__ = [
@@ -10,4 +12,6 @@ __all__ = [
 	"StrainFieldType",
 	"ConfigParams",
 	"dict_to_params",
+	"SimpleConfigParams",
+	"dict_to_simple_params",
 ]
